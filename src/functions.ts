@@ -8,8 +8,8 @@
  */
 function greet(name: string): void {
   // Your code here
+  console.log(`Hello ${name}`);
 }
-
 /**
  * isOdd(n):
  * - Accepts a "n" parameter of type "number"
@@ -21,8 +21,11 @@ function greet(name: string): void {
  */
 function isOdd(n: number): boolean {
   // Your code here
-
-  return false; // replace false with what you see is fit
+  if (n % 2 == 0) {
+    return false;
+  } else {
+    return true;
+  }
 }
 
 /**
@@ -36,8 +39,7 @@ function isOdd(n: number): boolean {
  */
 function oddsSmallerThan(n: number): number {
   // Your code here
-
-  return -1; // replace -1 with what you see is fit
+  return Math.floor(n / 2);
 }
 
 /**
@@ -52,6 +54,11 @@ function oddsSmallerThan(n: number): number {
  */
 function squareOrDouble(n: number): number {
   // Your code here
+  if (n % 2 == 0) {
+    return n * 2;
+  } else {
+    return n * n;
+  }
 
   return -1; // replace -1 with what you see is fit
 }
