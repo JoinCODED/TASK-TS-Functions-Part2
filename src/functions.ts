@@ -7,6 +7,7 @@
  * greet("Hamza") logs "Hello Hamza"
  */
 function greet(name: string): void {
+  console.log(`Hello ${name}`);
   // Your code here
 }
 
@@ -21,8 +22,14 @@ function greet(name: string): void {
  */
 function isOdd(n: number): boolean {
   // Your code here
+  if (n % 2 !== 0) {
+    return true; // n is odd
+  }
+  else{
+    return false;
+  }
 
-  return false; // replace false with what you see is fit
+  // replace false with what you see is fit
 }
 
 /**
@@ -36,9 +43,10 @@ function isOdd(n: number): boolean {
  */
 function oddsSmallerThan(n: number): number {
   // Your code here
-
-  return -1; // replace -1 with what you see is fit
+  // The number of odd numbers smaller than n is Math.floor(n / 2)
+  return Math.floor(n / 2);
 }
+
 
 /**
  * squareOrDouble(n):
@@ -52,8 +60,13 @@ function oddsSmallerThan(n: number): number {
  */
 function squareOrDouble(n: number): number {
   // Your code here
+  if (isOdd(n)) {
+    return n * n; // return square if odd
+  } else {
+    return n * 2; // return double if even
+  }
 
-  return -1; // replace -1 with what you see is fit
+  // replace -1 with what you see is fit
 }
 
 export { greet, isOdd, oddsSmallerThan, squareOrDouble };
