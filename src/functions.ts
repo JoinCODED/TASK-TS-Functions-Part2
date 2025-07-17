@@ -8,7 +8,9 @@
  */
 function greet(name: string): void {
   // Your code here
+  console.log("Hello " + name);
 }
+greet("Hamza");
 
 /**
  * isOdd(n):
@@ -21,8 +23,13 @@ function greet(name: string): void {
  */
 function isOdd(n: number): boolean {
   // Your code here
+  if (n % 2 === 0) {
+    return false;
+  } else {
+    return true;
+  }
 
-  return false; // replace false with what you see is fit
+  //return true; // replace false with what you see is fit
 }
 
 /**
@@ -36,9 +43,12 @@ function isOdd(n: number): boolean {
  */
 function oddsSmallerThan(n: number): number {
   // Your code here
+  return Math.floor(n / 2);
 
-  return -1; // replace -1 with what you see is fit
+  return 0; // replace -1 with what you see is fit
 }
+console.log(oddsSmallerThan(7));
+console.log(oddsSmallerThan(15));
 
 /**
  * squareOrDouble(n):
@@ -52,8 +62,15 @@ function oddsSmallerThan(n: number): number {
  */
 function squareOrDouble(n: number): number {
   // Your code here
+  if (n % 2 === 0) {
+    return n * 2;
+  } else {
+    return n * n;
+  }
 
-  return -1; // replace -1 with what you see is fit
+  return 0; // replace -1 with what you see is fit
 }
+console.log(squareOrDouble(16));
+console.log(squareOrDouble(9));
 
 export { greet, isOdd, oddsSmallerThan, squareOrDouble };
