@@ -7,7 +7,7 @@
  * greet("Hamza") logs "Hello Hamza"
  */
 function greet(name: string): void {
-  // Your code here
+  console.log("Hello " + name);
 }
 
 /**
@@ -16,13 +16,11 @@ function greet(name: string): void {
  * - returns true if it's odd, false otherwise
  *
  * e.g.
- * isOdd(7) -> true
- * isOdd(10) -> false
+ * isOdd(7)  => true
+ * isOdd(10) => false
  */
 function isOdd(n: number): boolean {
-  // Your code here
-
-  return false; // replace false with what you see is fit
+  return n % 2 !== 0;
 }
 
 /**
@@ -31,13 +29,17 @@ function isOdd(n: number): boolean {
  * - returns the number of ODD numbers smaller than "n"
  *
  * e.g.
- * oddsSmallerThan(7) -> 3; // the odd numbers being 1, 3, 5
- * oddsSmallerThan(15) -> 7; // the odd numbers being 1, 3, 5, 7, 9, 11, 13
+ * oddsSmallerThan(7)  => 3;  // odd numbers: 1, 3, 5
+ * oddsSmallerThan(15) => 7;  // odd numbers: 1, 3, 5, 7, 9, 11, 13
  */
 function oddsSmallerThan(n: number): number {
-  // Your code here
+  let count = 0;
 
-  return -1; // replace -1 with what you see is fit
+  for (let i = 1; i < n; i += 2) {
+    count++;
+  }
+
+  return count;
 }
 
 /**
@@ -47,13 +49,15 @@ function oddsSmallerThan(n: number): number {
  * - returns its double if it's even
  *
  * e.g.
- * squareOrDouble(16) -> 32; // (16 * 2)
- * squareOrDouble(9) -> 81; // (9 ^ 2)
+ * squareOrDouble(16) => 32; // (16 * 2)
+ * squareOrDouble(9)  => 81; // (9 ^ 2)
  */
 function squareOrDouble(n: number): number {
-  // Your code here
-
-  return -1; // replace -1 with what you see is fit
+  if (n % 2 === 0) {
+    return n * 2;
+  } else {
+    return n * n;
+  }
 }
 
 export { greet, isOdd, oddsSmallerThan, squareOrDouble };
